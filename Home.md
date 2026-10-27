@@ -1,5 +1,5 @@
 
-<img width="1916" height="821" alt="wiki_cover" src="https://github.com/user-attachments/assets/6990e6bf-90d7-4ce1-9139-1332dd9eba05" />
+<img src="https://github.com/user-attachments/assets/6990e6bf-90d7-4ce1-9139-1332dd9eba05" alt="wiki_cover" width="1200">
 
 Welcome to the plasmodium-iep-analysis wiki!
 # Plasmodium IEP Analysis Wiki
