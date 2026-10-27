@@ -14,7 +14,6 @@ in *Plasmodium falciparum* and *Plasmodium vivax* antigens.
 - [Targeted long-read variant calling](https://github.com/myonaung/plasmodium-iep-analysis/tree/main/targeted_long_read_variant_calling)
 - [Whole-genome short-read variant calling](https://github.com/myonaung/plasmodium-iep-analysis/tree/main/wgs_short_read_variant_calling)
 - [PURF analysis inputs](https://github.com/myonaung/plasmodium-iep-analysis/tree/main/PURF_residue_level_analysis_input)
-- [Software requirements](https://github.com/myonaung/plasmodium-iep-analysis/blob/main/requirements.txt)
 - [Repository README](https://github.com/myonaung/plasmodium-iep-analysis/blob/main/README.md)
 
 For installation instructions, directory structure and example commands, see
