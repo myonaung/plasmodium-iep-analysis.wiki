@@ -1,3 +1,6 @@
+
+<img width="1916" height="821" alt="wiki_cover" src="https://github.com/user-attachments/assets/6990e6bf-90d7-4ce1-9139-1332dd9eba05" />
+
 Welcome to the plasmodium-iep-analysis wiki!
 # Plasmodium IEP Analysis Wiki
 
@@ -19,5 +22,5 @@ in *Plasmodium falciparum* and *Plasmodium vivax* antigens.
 For installation instructions, directory structure and example commands, see
 the repository [README](https://github.com/myonaung/plasmodium-iep-analysis).
 
-Candidate IEPs and putative serotypes are computationally inferred and should
+IEPs and putative serotypes are computationally inferred and should
 not be interpreted as experimentally validated determinants of immune escape.
